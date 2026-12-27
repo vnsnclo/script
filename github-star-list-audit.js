@@ -10,7 +10,7 @@
    * 4. 找出“全部 Stars 里有，但没有放进任何列表”的未归类仓库
    *
    * 使用方式：
-   * 打开 https://github.com/stars/你的用户名
+   * 打开 https://github.com/你的用户名?tab=stars
    * 然后在浏览器控制台 Console 中完整粘贴运行。
    */
 
